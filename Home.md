@@ -24,6 +24,10 @@ Raiden is a scrolling shooter arcade game that was created by the japanese devel
 
 The plot of the game is very similar to other scrolling shooters, in the year 2090, the Earth is being attacked by aliens, in this case, known as Cranassians. In order to defend the planet, the World Alliance Military prototypes and builds a special aircraft that will be able to defeat the aliens, the "Raiden" aircraft.
 
+
+
+![](https://arcadelife.files.wordpress.com/2012/12/img_4954.jpg)
+
 ***
 
 ## Team members
