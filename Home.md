@@ -5,7 +5,17 @@
 ![](http://vignette1.wikia.nocookie.net/raidenbase/images/7/7a/RaidenLogo.png/revision/latest?cb=20160307170649)
 
 ***
+## Index
 
+* [General Analysis](https://github.com/Margeli/Raiden1990/wiki/General-Analysis)
+* [Design](https://github.com/Margeli/Raiden1990/wiki/Design)
+* [UI](https://github.com/Margeli/Raiden1990/wiki/UI)
+* [Audio](https://github.com/Margeli/Raiden1990/wiki/Audio)
+* [Art](https://github.com/Margeli/Raiden1990/wiki/Art)
+
+
+
+***
 ## Game description
 
 Raiden is a scrolling shooter arcade game that was created by the japanese developer Seibu Kaihatsu. The game was released on September 1990. The game contains eitght different scrolling missions where the player has to control the Raiden aircraft while dodging and destroying enemy air forces, ground soldiers, buildings and robots using firebolts, bombs and other collectable weapons, and trying to not be taken down.
