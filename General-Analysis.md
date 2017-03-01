@@ -6,9 +6,11 @@ sad
 asd
 ### Similar Games
 
-asd
-
-asd
+* Xevious
+* River Raid
+* Exed Exes
+* Terra Cresta
+* 1942
 
 ### Market Positioning
 
