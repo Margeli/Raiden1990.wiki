@@ -20,7 +20,7 @@
 ***
 ## Game description
 
-Raiden is a scrolling shooter arcade game that was created by the japanese developer Seibu Kaihatsu. The game was released on September 1990. The game contains eitght different scrolling missions where the player has to control the Raiden aircraft while dodging and destroying enemy air forces, ground soldiers, buildings and robots using firebolts, bombs and other collectable weapons, and trying to not be taken down.
+Raiden is a vertical scrolling shooter arcade game that was created by the japanese developer Seibu Kaihatsu. The game was released on September 1990. The game contains eitght different scrolling missions where the player has to control the Raiden aircraft while dodging and destroying enemy air forces, ground soldiers, buildings and robots using firebolts, bombs and other collectable weapons, and trying to not be taken down.
 
 The plot of the game is very similar to other scrolling shooters, in the year 2090, the Earth is being attacked by aliens, in this case, known as Cranassians. In order to defend the planet, the World Alliance Military prototypes and builds a special aircraft that will be able to defeat the aliens, the "Raiden" aircraft.
 
