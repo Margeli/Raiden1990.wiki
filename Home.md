@@ -9,10 +9,10 @@
 ## Team members
 1. Carles Margelí:
    * Code.
-   * Github:
+   * Github:[Margelí](https://github.com/Margeli)
 2. Vladislav Bulansev:
    * Code.
-   * Github:
+   * Github:[Vlaad96](https://github.com/vlaad96)
 3. Marc Climent:
    * Management.
    * Github:
