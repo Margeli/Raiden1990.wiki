@@ -7,8 +7,18 @@
 ***
 
 ## Team members
-* Carles Margelí:
-* Vladislav Bulansev:
-* Marc Climent
-* Arnau Gallofré
-* Pol Bosch
+1. Carles Margelí:
+   * Code.
+   * Github:
+2. Vladislav Bulansev:
+   * Code.
+   * Github:
+3. Marc Climent:
+   * Management.
+   * Github:
+4. Arnau Gallofré: 
+   * QA.
+   * Github:
+5. Pol Bosch:
+   * Art/Design.
+   * Github:
