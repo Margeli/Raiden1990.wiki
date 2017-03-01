@@ -7,8 +7,8 @@
 ***
 
 ## Team members
-*Carles Margelí:
-*Vladislav Bulansev:
-*Marc Climent
-*Arnau Gallofré
-*Pol Bosch
+* Carles Margelí:
+* Vladislav Bulansev:
+* Marc Climent
+* Arnau Gallofré
+* Pol Bosch
