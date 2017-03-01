@@ -7,7 +7,8 @@
 ***
 
 ## Team members
-1. Carles Margelí:   * Code.
+1. Carles Margelí:  
+   * Code.
    * Github: [Margelí](https://github.com/Margeli)
 
 2. Vladislav Bulansev:   * Code.
