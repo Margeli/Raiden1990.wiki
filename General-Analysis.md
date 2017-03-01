@@ -11,6 +11,10 @@ asd
 * Exed Exes
 * Terra Cresta
 * 1942
+* Batsugun
+* Gekirindan
+* Dragon Spirit
+* Gunbird
 
 ### Market Positioning
 
