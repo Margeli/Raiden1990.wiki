@@ -47,7 +47,7 @@ sa
 
 **Monitor:**
 *          **Orientation:** Vertical
-*          ** Palette colors:** 2048
+*          **Palette colors:** 2048
 *          **Type: Raster: Standard Resolution**
 *                                Scan Frequency: 60.0 Hz
 *                                Scan Period: 16.7 ms
@@ -78,8 +78,6 @@ sa
 
 **[Cabinet Styles](https://www.arcade-museum.com/cabinets.php):** Upright/Standard
 
-_All references are take from:_ https://www.arcade-museum.com/game_detail.php?game_id=9244 _and_ https://www.arcade-history.com/?page=detail&id=2163
-
 
 ***
 
@@ -108,3 +106,15 @@ Raiden is the first game of a many games series. It was released in April 1990. 
 10. Raiden IV (2007)
 
 11. Raiden V (2016)
+
+_**References:**_
+
+https://www.arcade-museum.com/game_detail.php?game_id=9244
+
+https://www.arcade-history.com/?page=detail&id=2163
+
+https://gaminghistory101.com/2012/03/07/raiden/
+
+http://www.mobygames.com/game-group/genre-scrolling-shoot-em-up
+
+http://www.mobygames.com/game/raiden
