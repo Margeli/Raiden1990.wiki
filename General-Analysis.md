@@ -39,8 +39,15 @@ sa
 
 **Genre:** Scrolling Shooter
 
+**Main CPU:** (2x) V30 (@ 10 Mhz)
+
+**Sound CPU:** Zilog Z80 (@ 3.579545 Mhz)
+
+**Sound Chips:** YM3812 (@ 3.579545 Mhz), OKI6295 (@ 8 Khz)
+
 **Monitor:**
 *          **Orientation:** Vertical
+*          ** Palette colors:** 2048
 *          **Type: Raster: Standard Resolution**
 *                                Scan Frequency: 60.0 Hz
 *                                Scan Period: 16.7 ms
@@ -71,19 +78,22 @@ sa
 
 **[Cabinet Styles](https://www.arcade-museum.com/cabinets.php):** Upright/Standard
 
-__All references are take from: https://www.arcade-museum.com/game_detail.php?game_id=9244
+_All references are take from:_ https://www.arcade-museum.com/game_detail.php?game_id=9244 _and_ https://www.arcade-history.com/?page=detail&id=2163
 
 
 ***
 
 # History of the game
 
-as
-a
-srergaerg
-a
-s
-as
-
-a
-s
+Raiden is the first game of a many games series. It was released in April 1990. As background story/interesting facts we can say that the title of the game translates in Japanese as 'Thunder and lightning'. The Raiden series consists of 11 games:
+1. Raiden (1990)
+2. Raiden II (1993)
+3. Raiden DX (1994)
+4. Raiden II NEW (1996)
+5. Raiden Fighters (1996)
+6. Raiden Fighters 2 - Operation Hell Dive (1997)
+7. Raiden Fighters Jet (1998)
+8. Raiden Fighters 2 - 2000 Operation Hell Dive (2000)
+9. Raiden III (2005)
+10. Raiden IV (2007)
+11. Raiden V (2016)
