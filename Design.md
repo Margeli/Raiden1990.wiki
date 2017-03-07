@@ -1,5 +1,7 @@
 ## Narrative structure
 
+**Plot:** "In the year 2090, Earth is invaded by extra-terrestrials. The World Alliance of Nations has developed a supersonic attack fighter, Raiden, to defend the Earth. A pilot must take control of the experimental fighter to destroy the alien warships that just happen to look like odd variations of typical military tanks and planes with gadgets attached to them."
+
 ***
 
 ## Analysis of each level
