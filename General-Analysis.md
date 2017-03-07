@@ -32,9 +32,13 @@ sa
 # Technical profile
 
 **Name:** Raiden
+
 **Manufacturer:** Seibu Kaihatsu
+
 **Year:** 1990
+
 **Genre:** Scrolling Shooter
+
 **Monitor:**
 *          **Orientation:** Vertical
 *          **Type:** Raster: Standard Resolution 
@@ -45,6 +49,27 @@ sa
 *                               Sync Pulse: 0.2 ms
 *                               Screen: 262 lines
 *                               Resolution: 240 lines
+* **CRT:** Color
+
+**Conversion Class:** [JAMMA](https://www.arcade-museum.com/pinouts-class/JAMMA.html)
+
+**Settings:** [Raiden Dipswitch Settings](https://www.arcade-museum.com/dipswitch-settings/9244.html)
+
+**Number of Simultaneous Players:** 2
+
+**Maximum number of Players:** 2
+
+**Gameplay:** Joint
+
+**Control Panel Layout:** Multiple Player
+
+**Controls:**
+* Joystick: 8-way
+* Buttons: 2
+
+**Sound:** Amplified Mono (one channel)
+
+**[Cabinet Styles](https://www.arcade-museum.com/cabinets.php):** Upright/Standard
 
 
 ***
