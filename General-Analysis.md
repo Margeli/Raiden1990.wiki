@@ -48,6 +48,7 @@ sa
 **Monitor:**
 *          **Orientation:** Vertical
 *          **Palette colors:** 2048
+*          **Video Resolution:** 224 x 256 pixels
 *          **Type: Raster: Standard Resolution**
 *                                Scan Frequency: 60.0 Hz
 *                                Scan Period: 16.7 ms
