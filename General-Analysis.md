@@ -86,14 +86,25 @@ _All references are take from:_ https://www.arcade-museum.com/game_detail.php?ga
 # History of the game
 
 Raiden is the first game of a many games series. It was released in April 1990. As background story/interesting facts we can say that the title of the game translates in Japanese as 'Thunder and lightning'. The Raiden series consists of 11 games:
+
 1. Raiden (1990)
+
 2. Raiden II (1993)
+
 3. Raiden DX (1994)
+
 4. Raiden II NEW (1996)
+
 5. Raiden Fighters (1996)
+
 6. Raiden Fighters 2 - Operation Hell Dive (1997)
+
 7. Raiden Fighters Jet (1998)
+
 8. Raiden Fighters 2 - 2000 Operation Hell Dive (2000)
+
 9. Raiden III (2005)
+
 10. Raiden IV (2007)
+
 11. Raiden V (2016)
