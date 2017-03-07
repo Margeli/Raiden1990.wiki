@@ -3,6 +3,7 @@
 Raiden is a "shoot'em up" type of game, scrolling shoot'em up specifically. This genre is considered to have his origins between the late 1970s and the early 1980s with games like 'Space Invaders' (1978), 'Scramble' (1981) or 'Xevious' (1982). 
 
 ![](http://www.mobygames.com/images/shots/l/101329-space-invaders-snes-screenshot-color-screen-the-ufo-in-the.png)
+_Screenshot of Space Invaders_
 
 Shoot'em up genre consists on controlling some type of character, usually an aircraft, throught a vertical or horizontal scrolling screen. The goal of the game is to pass through the different levels in which the objective is to destroy the enemy and make through the level without getting destroyed by dodging the bullets, bombs or different firepower attacks. During every level, a variety of power-ups often are present. They appear after killing enemies and are supposed to enhance the user experience by making it a bit easier to get to the end of the level without dying, while also providing some variation of weapons.
 
