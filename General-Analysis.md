@@ -71,6 +71,8 @@ sa
 
 **[Cabinet Styles](https://www.arcade-museum.com/cabinets.php):** Upright/Standard
 
+__All references are take from: https://www.arcade-museum.com/game_detail.php?game_id=9244
+
 
 ***
 
