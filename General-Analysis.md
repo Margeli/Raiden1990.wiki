@@ -41,14 +41,14 @@ sa
 
 **Monitor:**
 *          **Orientation:** Vertical
-*          **Type:** Raster: Standard Resolution 
-*                               Scan Frequency: 60.0 Hz
-*                               Scan Period: 16.7 ms
-*                               Active Video: 15.3 ms
-*                               Video Delay: 1.2 ms
-*                               Sync Pulse: 0.2 ms
-*                               Screen: 262 lines
-*                               Resolution: 240 lines
+*          **Type: Raster: Standard Resolution**
+*                                Scan Frequency: 60.0 Hz
+*                                Scan Period: 16.7 ms
+*                                Active Video: 15.3 ms
+*                                Video Delay: 1.2 ms
+*                                Sync Pulse: 0.2 ms
+*                                Screen: 262 lines
+*                                Resolution: 240 lines
 * **CRT:** Color
 
 **Conversion Class:** [JAMMA](https://www.arcade-museum.com/pinouts-class/JAMMA.html)
