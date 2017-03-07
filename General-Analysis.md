@@ -2,7 +2,8 @@
 
 Raiden is a "shoot'em up" type of game, scrolling shoot'em up specifically. This genre is considered to have his origins between the late 1970s and the early 1980s with games like 'Space Invaders' (1978), 'Scramble' (1981) or 'Xevious' (1982). 
 
-![](http://www.mobygames.com/images/shots/l/101329-space-invaders-snes-screenshot-color-screen-the-ufo-in-the.png)
+![Space Invaders](http://www.mobygames.com/images/shots/l/101329-space-invaders-snes-screenshot-color-screen-the-ufo-in-the.png)
+![cabinet](http://www.videoamusement.com/wp-content/uploads/2014/12/Raiden-Arcade.jpg) _Raiden Cabinet_
 
 _Screenshot of Space Invaders_
 
@@ -19,6 +20,11 @@ Shoot'em up genre consists on controlling some type of character, usually an air
 * Gekirindan
 * Dragon Spirit
 * Gunbird
+
+![1942](https://www.c64-wiki.com/images/7/71/1942_game2.gif)
+![Xevious](http://www.retrogamesnow.co.uk/wp-content/uploads/2012/10/xevious-arcade-screenshot.png) _Xevious (1982)_
+
+_1942 (1984)_
 
 ### Market Positioning
 
@@ -84,29 +90,75 @@ sa
 
 # History of the game
 
-Raiden is the first game of a many games series. It was released in April 1990. As background story/interesting facts we can say that the title of the game translates in Japanese as 'Thunder and lightning'. The Raiden series consists of 11 games:
+Raiden is the first game of a many games series. It was released in April 1990. As background story/interesting facts we can say that the title of the game translates in Japanese as 'Thunder and lightning'. The Raiden series consists of: 
 
-1. Raiden (1990)
+**Main Games**
 
-2. Raiden II (1993)
+Raiden (1990)
 
-3. Raiden DX (1994)
+Raiden II (1993)
 
-4. Raiden II NEW (1996)
+Raiden DX (1994)
 
-5. Raiden Fighters (1996)
+Raiden II NEW (1996)
 
-6. Raiden Fighters 2 - Operation Hell Dive (1997)
+Raiden III (2005)
 
-7. Raiden Fighters Jet (1998)
+Raiden IV (2007)
 
-8. Raiden Fighters 2 - 2000 Operation Hell Dive (2000)
+Raiden V (2016)
 
-9. Raiden III (2005)
+**Spinoffs**
 
-10. Raiden IV (2007)
+Viper Phase 1 (1995)
 
-11. Raiden V (2016)
+Raiden Fighters (1996)
+
+Raiden Fighters 2 (1997)
+
+Raiden Fighters Jet (1998)
+
+**Compilations**
+
+The Raiden Project (1995)(PS1)
+Raiden Fighters Aces (2008)(XBOX 360)
+
+
+All of these sequels spinoffs shared the same core gameplay and experience, but added additional weapons, backgrounds, features, effects and items. 
+The game was released in different ports: consoles, computers and mobile phone systems.
+
+**CONSOLES**
+
+NEC PC-Engine (1991)
+
+Sega Mega Drive (1991) "Raiden Trad"
+
+Nintendo Super Famicom (1991) "Raiden Densetsu"
+
+Nintendo Super Famicom (1992) "Raiden Trad"
+
+PC Engine Super CD-ROM (04/1992) "Super Raiden"
+
+Atari Jaguar (1994)
+
+Sony PlayStation (1995) "The Raiden Project"
+
+Atari Lynx (1997)
+
+Sony PlayStation (2002) "MajorWave Series"
+
+**COMPUTERS**
+
+FM Towns PC (1991) "Raiden Densetsu"
+
+PC [MS-DOS, CD-ROM]
+
+**MOBILE PHONES**
+
+Google Play: Raiden Legacy (december 2012)
+
+Apple App Store: Raiden Legacy (december 2012)
+
 
 _**References:**_
 
