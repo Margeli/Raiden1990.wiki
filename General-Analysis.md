@@ -31,12 +31,21 @@ sa
 
 # Technical profile
 
+**Name:** Raiden
+**Manufacturer:** Seibu Kaihatsu
+**Year:** 1990
+**Genre:** Scrolling Shooter
+**Monitor:**
+          * **Orientation:** Vertical
+          * **Type:** Raster: Standard Resolution 
+                              Scan Frequency: 60.0 Hz
+                              Scan Period: 16.7 ms
+                              Active Video: 15.3 ms
+                              Video Delay: 1.2 ms
+                              Sync Pulse: 0.2 ms
+                              Screen: 262 lines
+                              Resolution: 240 lines
 
-as
-as
-dasargwreqet
-as
-s
 
 ***
 
