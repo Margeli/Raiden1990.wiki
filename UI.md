@@ -46,7 +46,7 @@ In the game you will find this properties.
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0009.png)
 
 
-When you get killed a countdown from 10 to 0 pops up. If any button is pressed the game is over. If there's more credits and the corresponding button to the player is pressed the game will continue.
+When you get killed a countdown from 10 to 0 pops up and with your explosion the enemies around get damaged. If any button is pressed the game is over. If there's more credits and the corresponding button to the player is pressed the game will continue.
 
 
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_01.png)
