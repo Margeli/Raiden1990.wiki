@@ -33,9 +33,13 @@
 
 ###Stage 1 
 
-* **Firsts Aircrafts**: First, they apear three little ships which aren't able to shoot you. This is probably because the creator wanted to give the player time to get used to the controls. They can only kill you if you crash with them. You kill them with one shot and you get 150 points for each one. Then, it apears another ship which can't shoot you, but is much bigger than the previous ones, so it has more health. You need to hit it 15 times to kill it.
+* **Firsts Aircrafts.**
+ 
+**1. Light shooters:** Three litle ships that aren't capable of killing you unless you collide with them appear as soon as the raiden aircraft approaches the coastline. This was probably designed in this way with the purpose to give a bit of time to the player to get used to controlling the aircraft. These light shooters will only shoot each and fly away afterwards. They can be easily destroyed with only one bullet for each, and if done so, the player receives 150 points for each one of them.
 
-* **Tank**: This enemy is a little tank which is constantly shooting you through it's canon. The tank takes a few time to fix you with the cannon so if you move quickly side to side you can easily get rid of it. If you shoot the tank two times, you destroy it's cannon, so it becomes unable to hit you, and with one more shot, you destroy it completely, giving you 190 points.
+**2. Additional shooter.** After the three small ships, a bigger one will invade your screen. This one is still quite as inoffensive as the other ones, however, it takes more time to get it killed. It will take the player 15 bullets to get over it.
+
+* **Tank**: This enemy is a wee tank which is shooting at you at a low rate of fire through it's cannon. It takes some time for the tank to target you with the cannon, so if you move fast enough side to side you can easily get rid of it. Tanks cannot destroy you upon 'contact' as it only seems the contact exists due to the 2D. Nevertheless,Tanks can only stay on the ground, of course, and its movement is quite logical as they only move through a terrain in which a real tank could move through too. So there is no real contact between the tank on the ground and the aircraft you are playing with, which is flying in the air. If you shoot the tank two times, you destroy it's cannon, so it becomes unable to fire its weapon and hit you, and with one additional shot, you destroy it completely, giving you 190 points. 
 
 
 ## Missil Power Up
