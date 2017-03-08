@@ -33,7 +33,7 @@ After having looked for information about the game and having played it, we can 
 
 **Stage 8.** This is the final stage of the game and it consists on defeating the final boss, Doreineji Core, who is a green module with a Red Crystal contained inside. It fights in a traditional manner to many bosses by firing a few random bullets across parts of the stage, with some areas where the player won't be hit, which makes the Doreineji Core an easier boss to fight.
 
-![baws](https://github.com/Margeli/Raiden1990/blob/master/Wiki%20Material/Art/screenshots/finalboss.png) _Final Boss: Doreineji Core_
+![baws](https://github.com/Margeli/Raiden1990/blob/master/Wiki%20Material/Art/screenshots/Final_Boss1.png) _Final Boss: Doreineji Core_
 
 **Sprite of the Raiden aircraft for player 1 and 2.**
 
