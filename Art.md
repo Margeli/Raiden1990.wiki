@@ -35,10 +35,15 @@ After having looked for information about the game and having played it, we can 
 
 ![baws](https://github.com/Margeli/Raiden1990/blob/master/Wiki%20Material/Art/screenshots/finalboss.png) _Final Boss: Doreineji Core_
 
+**Sprite of the Raiden aircraft for player 1 and 2.**
+
+![p1andp2](https://github.com/Margeli/Raiden1990/blob/master/Wiki%20Material/Art/Sprite%20sheet%20of%20aircraft.png)
+
+This is the sprite sheet for the aircraft for the two possible players. Among the two of them there are minimal changes, the most visual one being the color, red for player one and blue for player two. The size of each sprite is 32x32, with the small ones being 16x16 pixels. Both of them can be improved with power-ups.
+
+In conclusion, Raiden is a sci-fi game that follows the plot of an alien ivasion to planet Earth, that have to be defended by a powerful aircraft created by the military. As the game was launched in 1990, the technologies seen in the game, either it is the raiden spaceship itselt, the carrier it is launched from or the enemy weapons, artillery and crafts, are quite futuristic and science fiction based as in that times, this kind of technologies were only imaginable.
+
 ***
 
 ## Sprites
 
-***
-
-## Level art
