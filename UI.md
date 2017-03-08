@@ -15,6 +15,8 @@ If the player do not insert any coins the title screen will change to this (noy 
 
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0006.png)
 
+
+
 When a coin is entered (pressing "5" for player 1 and pressing "6" for player 2 if playing in pc) you can choose between 2 players (pressing "1" for red or "2" for blue if playing in pc).
 To play multiplayer (both players must have coins entered) the game must be already started. Pressing the corresponding button for the player 2 will make him join the game.
 
@@ -57,3 +59,15 @@ Those are the "End of stage" screens from 1 to 3.
 
 
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/PuntuationScreen.png)
+
+
+
+That's the highscores screen that you get when you save your highscore.
+
+
+
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/WIN.png)
+
+
+
+If you achieve to get through the hole game that's the screen that shows up.
