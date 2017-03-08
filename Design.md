@@ -31,9 +31,9 @@
 
 ##Enemies
 
-###First Level 
+###Stage 1 
 
-* **First Ships**: First, they apear three little ships which aren't able to shoot you. This is probably because the creator wanted to give the player time to get used to the controls. They can only kill you if you crash with them. You kill them with one shot and you get 150 points for each one. Then, it apears another ship which can't shoot you, but is much bigger than the previous ones, so it has more health. You need to hit it 15 times to kill it.
+* **Firsts Aircrafts**: First, they apear three little ships which aren't able to shoot you. This is probably because the creator wanted to give the player time to get used to the controls. They can only kill you if you crash with them. You kill them with one shot and you get 150 points for each one. Then, it apears another ship which can't shoot you, but is much bigger than the previous ones, so it has more health. You need to hit it 15 times to kill it.
 
 * **Tank**: This enemy is a little tank which is constantly shooting you through it's canon. The tank takes a few time to fix you with the cannon so if you move quickly side to side you can easily get rid of it. If you shoot the tank two times, you destroy it's cannon, so it becomes unable to hit you, and with one more shot, you destroy it completely, giving you 190 points.
 
