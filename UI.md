@@ -34,12 +34,13 @@ To play multiplayer (both players must have coins entered) the game must be alre
 The game starts with the spaceship taking off from an aircraft carrier
 
 
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0007.png)
+
+
+Multiplayer looks like this
+
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0011.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0012.png)
-
-
-When bo
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0007.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0008.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0009.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0010.png)
