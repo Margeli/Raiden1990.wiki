@@ -65,7 +65,7 @@ Level 3: 4 missiles, 2 in the front and 2 bigger behind.
 
 ## Controls
 
-The controls of raiden are very simple. There are only two buttons and a 8-way joystick for each player. The red button is for shooting, the blue one is for throwing the bomb and the joystick is for moving the plane around the screen. Finally, there are two more buttons on the upper side: The first one is for starting the game with one player and the second one is for playing 2 players.
+The controls of raiden are very simple. There are only two buttons and a 8-way joystick for each player. The red button is for shooting, the blue one is for throwing the bomb and the joystick is for moving the plane around the screen. Finally, there are two more buttons on the upper side: The first one is for starting the game with one player and the second one is for 2 players.
 
 
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/Design%20Material/Raiden_Controls.jpg)
