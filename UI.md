@@ -1,40 +1,33 @@
 You cand find the [UI images](https://github.com/Margeli/Raiden1990/tree/master/Wiki%20Material/UI%20images) in our repository.
 
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0000.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0001.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0000.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0001.png)
 
 When starting the game this wall/door closes and then opens to the title screen.
 
 
-
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0002.png)
-
-This is the title screen.
-
-
-
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0003.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0004.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0003.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0004.png)
 
 If the player do not insert any coins the title screen will change to this (noy playable) demo of the game.
 
 
 
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0006.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0006.png)
 
 When a coin is entered (pressing "5" for player 1 and pressing "6" for player 2 if playing in pc) you can choose between 2 players (pressing "1" for red or "2" for blue if playing in pc).
 To play multiplayer (both players must have coins entered) the game must be already started. Pressing the corresponding button for the player 2 will make him join the game.
 
 
 
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0018.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0019.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0018.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0019.png)
 
 
 The game starts with the spaceship taking off from an aircraft carrier.
 
 
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0007.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0007.png)
 
 
 Multiplayer looks like this.
@@ -46,18 +39,20 @@ Multiplayer looks like this.
 In the game you will find this properties.
 
 
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0015.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0008.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0009.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0015.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0008.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0009.png)
 
 
 When you get killed a countdown from 10 to 0 pops up. If any button is pressed the game is over. If there's more credits and the corresponding button to the player is pressed the game will continue.
 
 
-Those are the "End of stage" screens from 1 to 8.
-
-
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_01.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_02.png)
 
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/Thumb_Raiden_-_1990_-_Seibu_Kaihatsu.jpg)
+
+Those are the "End of stage" screens from 1 to 8.
+
+
+
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Thumb_Raiden_-_1990_-_Seibu_Kaihatsu.jpg)
