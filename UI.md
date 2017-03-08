@@ -1,5 +1,7 @@
+You cand find the [UI images](https://github.com/Margeli/Raiden1990/tree/master/raiden) in our repository.
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0000.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0001.png)
+When starting the game this wall/door closes and then opens to the title screen.
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0002.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0003.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0004.png)
