@@ -1,4 +1,4 @@
-You cand find the [UI images](https://github.com/Margeli/Raiden1990/tree/master/raiden) in our repository.
+You cand find the [UI images](https://github.com/Margeli/Raiden1990/tree/master/Wiki%20Material/UI%20images) in our repository.
 
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0000.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0001.png)
@@ -31,23 +31,33 @@ To play multiplayer (both players must have coins entered) the game must be alre
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0019.png)
 
 
-The game starts with the spaceship taking off from an aircraft carrier
+The game starts with the spaceship taking off from an aircraft carrier.
 
 
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0007.png)
 
 
-Multiplayer looks like this
+Multiplayer looks like this.
 
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0011.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0012.png)
+
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/UI%20explained.jpg)
+
+
+In the game you will find this properties.
+
+
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0015.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0008.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0009.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0010.png)
 
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0013.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0014.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0015.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0016.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/0017.png)
+
+When you get killed a countdown from 10 to 0 pops up. If any button is pressed the game is over. If there's more credits and the corresponding button to the player is pressed the game will continue.
+
+
+Those are the "End of stage" screens from 1 to 8.
+
+
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_01.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_02.png)
+
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/raiden/Thumb_Raiden_-_1990_-_Seibu_Kaihatsu.jpg)
