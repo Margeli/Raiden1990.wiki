@@ -49,6 +49,7 @@ When you get killed a countdown from 10 to 0 pops up. If any button is pressed t
 
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_01.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_02.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_03.png)
 
 
 Those are the "End of stage" screens from 1 to 3.
