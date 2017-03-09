@@ -35,7 +35,7 @@
 
 * **Firsts Aircrafts.**
  
-**1. Light shooters:** Three litle ships that aren't capable of killing you unless you collide with them appear as soon as the raiden aircraft approaches the coastline. This was probably designed in this way with the purpose to give a bit of time to the player to get used to controlling the aircraft. These light shooters will only shoot each and fly away afterwards. They can be easily destroyed with only one bullet for each, and if done so, the player receives 150 points for each one of them.
+**1. Light shooters:** Three litle ships that aren't capable of killing you unless you collide with them appear as soon as the raiden aircraft approaches the coastline. This was probably designed in this way with the purpose of giving a bit of time to the player to get used to controlling the aircraft. These light shooters will only shoot each and fly away afterwards. They can be easily destroyed with only one bullet for each, and if done so, the player receives 150 points for each one of them.
 
 **2. Additional shooter.** After the three small ships, a bigger one will invade your screen. This one is still quite as inoffensive as the other ones, however, it takes more time to get it killed. It will take the player 15 bullets to get over it.
 
