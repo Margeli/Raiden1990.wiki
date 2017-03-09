@@ -64,7 +64,9 @@ Level 3: 4 missiles, 2 in the front and 2 bigger behind.
 
 
 ## Gameplay
+The game starts out easier than most shooters, but becomes more challenging very quickly. The great thing about Raiden is that if you're hit and lose your upgrades, you're not completely screwed over. You can quickly get some upgrades back if you react fast enough. One problem one might have with the game is that the ships move somewhat slowly, and your speed can't be upgraded. This problem is minor, however, and shouldn't hinder one's enjoyment of the game.
 
+Power-ups are easy to keep track of, and can be utilized without ever taking your concentration away from the action. Upgrades come in the form of small squares that change from red to blue; its current color at the time you grab it determines which type of shot you will have. Using the power-ups, you can switch between a wide-ranged volley of somewhat weak shots or a concentrated laser that quickly destroys anything in its path, as well as two different kinds of missiles. Both types of shots work well in varying situations, and the missiles can effectively balance out their weaknesses.
 ***
 
 ## Controls
