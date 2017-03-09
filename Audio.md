@@ -16,17 +16,3 @@ Fighting Thunder| 5 & 8
 * Raiden-Continue?
 * Raiden-Name Registration --> Game Over
 * Coin sound effect
-
-
-
-
-***
-
-***
-
-## FX
-***
-
-***
-
-***
