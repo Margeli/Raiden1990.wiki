@@ -15,6 +15,7 @@ Fighting Thunder| 5 & 8
 * Intermission --> Round Clear
 * Raiden-Continue?
 * Raiden-Name Registration --> Game Over
+* Coin sound effect
 
 
 
