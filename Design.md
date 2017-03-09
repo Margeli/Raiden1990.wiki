@@ -47,7 +47,7 @@
 The missiles have 4 levels, from 0 (no missiles) to level 3 (max. power). The speed attack is a little bit lower than the bullets. Both type of missiles are cumulative, no matter what type of missile you take, and the power type change during the time, while you don’t take it.
 
 
-# Homing missile: The sign is a green H. They are guided missiles that follow the enemies.
+**Homing missile:** The sign is a green H. They are guided missiles that follow the enemies.
 
 Level 0: No missiles.
 Level 1: Shot 2 missiles with low effectiveness.
@@ -55,7 +55,7 @@ Level 2: Shot 4 missiles a little bit faster and a little bit more effective.
 Level 3: Shot 4 big missiles, faster and more effective.
 
 
-# Nuclear missile: The sign is a yellow M. The missiles go vertical to the top of the screen, and if you hit one enemy the missile do an explosion with area damage.
+**Nuclear missile:** The sign is a yellow M. The missiles go vertical to the top of the screen, and if you hit one enemy the missile do an explosion with area damage.
 
 Level 0: No missiles.
 Level 1: 2 missiles.
