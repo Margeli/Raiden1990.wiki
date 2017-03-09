@@ -6,6 +6,12 @@ You cand find the [UI images](https://github.com/Margeli/Raiden1990/tree/master/
 When starting the game this wall/door closes and then opens to the title screen.
 
 
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0002.png)
+
+
+That's the title screen.
+
+
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0003.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0004.png)
 
