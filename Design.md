@@ -41,15 +41,15 @@
 
 **3. Tank:** This enemy is a wee tank which is shooting at you at a low rate of fire through it's cannon. It takes some time for the tank to target you with the cannon, so if you move fast enough side to side you can easily get rid of it. Tanks cannot destroy you upon 'contact' as it only seems the contact exists due to the 2D. Nevertheless,Tanks can only stay on the ground, of course, and its movement is quite logical as they only move through a terrain in which a real tank could move through too. So there is no real contact between the tank on the ground and the aircraft you are playing with, which is flying in the air. If you shoot the tank two times, you destroy it's cannon, so it becomes unable to fire its weapon and hit you, and with one additional shot, you destroy it completely, giving you 190 points.
 
-**4. Green Spaceship:** It will appear 3 of this ships and they will shoot a burst of 5 bullets from every wing, a total of 10 bullets aiming you. To destroy this machines you will need to hit they 20 times (with no Power Ups). When they approach you, they will try to do a melee attack, and if you dogde them, they will dissapear from the bottom of the screen and then ,they will return and they will shoot with the bottom of the ship some bullets in different directions.
+**4. Green Spaceships:** Three of this ships will appear and will shoot a burst of 5 bullets from every wing, with a total of 10 bullets aiming you. To destroy this type of machines 20 hits will be needed (with no Power Ups). When they approach you, they will try to do a melee attack from behind and if you dogde it, they will disapear off the screen and return afterwards. By dodging them one more time they will disappear and will not come at you again.
 
-**5. Rotary Tank:** These 2 tank has a rotatory weapon on the roof that shoot random bullets in all directions. They move symmetrically and you need 30 hits to kill them.
+**5. Rotary Tank:** These 2 tank has a rotatory weapon on the roof that shoot every 2 seconds. They move lineally and you need 30 hits to kill them.
 
-**6. Static Cannon:** You need 4 shoots to kill this turrets that shot according to the time, no matter if they shoot you or not. You recieve 100 points per static cannon you destroy.
+**6. Static Cannon:** You need 4 shoots to kill these turrets that shot according to the time, no matter if they shoot you or not. You recieve 100 points per static cannon you destroy.
 
-**7. White Airship:** There are 2 of this ships and they have 2 cannons each one. They shoot a burst of 5 bullets from each cannon, parallel one to the other, and one second after, another 2 bullets per cannon. The bullets can be destroyed with your bullets. You kill this ships with 30 hits. 
+**7. White Airship:** There are 2 of this ships that have 2 cannons each. They shoot 5 bullets from each cannon, parallel one to the other, and one second after, another 2 bullets per cannon. The bullets can be destroyed with your bullets. You kill this ships with 30 hits. 
 
-**8. Bomb:** When you hit a bomb 3 times, it explode and throw bullets in all directions
+**8. Bomb:** They move in a lineal vertical position. It takes 4 bullets to destroy them, and when done so, they will shoot bullets around itself in a circular trajectory.
 
 
 ## Missil Power Up
