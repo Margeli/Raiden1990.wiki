@@ -1,7 +1,7 @@
 
 #Petabytes Project 1: Raiden 
 ***
-
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/Design%20Material/PetaBytes_logo.jpg)
 
 ## Game Title
 ![](http://vignette1.wikia.nocookie.net/raidenbase/images/7/7a/RaidenLogo.png/revision/latest?cb=20160307170649)
