@@ -85,3 +85,5 @@ The controls of raiden are very simple. There are only two buttons and a 8-way j
 
 
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/Design%20Material/Raiden_Controls.jpg)
+
+Reference: http://www.gallopingghostarcade.com/qr/raiden/manual.pdf
