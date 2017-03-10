@@ -4,7 +4,7 @@
 
 ***
 
-## Analysis of each level
+## Analysis
 
 ### Item list
 * **Red beacon:** Gives the Vulcan firepower.
