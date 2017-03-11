@@ -92,4 +92,4 @@ That's the highscores screen that you get when you save your highscore.
 
 
 
-If you achieve to get through the hole game that's the screen that shows up. And then the game continues in stage 1 again repeating itself with no changes.
+If you achieve to get through the hole game that's the screen that shows up. And then the game continues in Stage 1 again repeating itself with no changes.
