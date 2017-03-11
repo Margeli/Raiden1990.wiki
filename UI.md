@@ -61,7 +61,7 @@ When you get killed a countdown from 10 to 0 pops up and with your explosion the
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_4.png)
 
 
-Between Stage 5 and Stage 6 the Spaceship returns to the starting aircraft carrier but in a damaged version. Then it takes of again to the space. 
+Between Stage 5 and Stage 6 the Spaceship returns to the starting aircraft carrier but in a damaged version. Then it takes off again to the space. 
 
 
 
