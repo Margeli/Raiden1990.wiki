@@ -55,6 +55,16 @@ In the game you will find this properties.
 When you get killed a countdown from 10 to 0 pops up and with your explosion the enemies around get damaged. If any button is pressed the game is over. If there's more credits and the corresponding button to the player is pressed the game will continue.
 
 
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_1.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_2.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_3.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_4.png)
+
+
+Between Stage 5 and Stage 6 the Spaceship returns to the starting aircraft carrier but in a damaged version. Then it takes of again to the space. 
+
+
+
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_01.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_02.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_03.png)
@@ -67,15 +77,6 @@ When you get killed a countdown from 10 to 0 pops up and with your explosion the
 
 Those are all the "End of stage" screens.
 
-
-
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_1.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_2.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_3.png)
-![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_4.png)
-
-
-Between Stage 5 and Stage 6 the Spaceship returns to the starting aircraft carrier but in a damaged version. Then it takes of again to the space. 
 
 
 
