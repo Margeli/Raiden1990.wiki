@@ -58,9 +58,24 @@ When you get killed a countdown from 10 to 0 pops up and with your explosion the
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_01.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_02.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_03.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_stage_4.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_5.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_stage_6.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/End_Stage_07.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/End_Stages/Ens_Stage_08.png)
 
 
-Those are the "End of stage" screens from 1 to 3.
+Those are all the "End of stage" screens.
+
+
+
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_1.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_2.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_3.png)
+![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/Change_to_space_4.png)
+
+
+Between Stage 5 and Stage 6 the Spaceship returns to the starting aircraft carrier but in a damaged version. Then it takes of again to the space. 
 
 
 
