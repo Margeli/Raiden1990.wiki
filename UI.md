@@ -1,4 +1,4 @@
-You cand find the [UI images](https://github.com/Margeli/Raiden1990/tree/master/Wiki%20Material/UI%20images) in our repository.
+You can find the [UI images](https://github.com/Margeli/Raiden1990/tree/master/Wiki%20Material/UI%20images) in our repository.
 
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0000.png)
 ![](https://raw.githubusercontent.com/Margeli/Raiden1990/master/Wiki%20Material/UI%20images/0001.png)
