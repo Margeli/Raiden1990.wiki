@@ -46,4 +46,4 @@ In conclusion, Raiden is a sci-fi game that follows the plot of an alien ivasion
 ***
 
 ## Sprites
-
+In the following link you can find the folder with all the sprites -> [Sprites](https://github.com/Margeli/Raiden1990/tree/master/Wiki%20Material/Art/Sprites)
