@@ -1,4 +1,3 @@
-http://raidenbase.wikia.com/wiki/Raiden
 
 ![raiden art](https://i.ytimg.com/vi/xKLTsIjWb28/hqdefault.jpg)
 
