@@ -22,16 +22,9 @@ Shoot'em up genre consists on controlling some type of character, usually an air
 * Gunbird
 
 ![1942](https://www.c64-wiki.com/images/7/71/1942_game2.gif)
-![Xevious](http://www.retrogamesnow.co.uk/wp-content/uploads/2012/10/xevious-arcade-screenshot.png) _Xevious (1982)_
+![Xevious](http://www.retrogamesnow.co.uk/wp-content/uploads/2012/10/xevious-arcade-screenshot.png) _Xevious(1982)_
 
 _1942 (1984)_
-
-### Market Positioning
-
-as
-as
-as
-sa
 
 ***
 
